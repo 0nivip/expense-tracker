@@ -1,5 +1,7 @@
 # Expense Tracker (Python CLI)
 
+Processes and analyzes user expense data using Python.
+
 This is a console-based expense tracking application written in Python.
 
 The program allows users to record expenses, analyze spending, and
@@ -27,6 +29,10 @@ filter data by categories.
 
 -   main.py --- user interface and menu logic
 -   utils.py --- core logic and data processing
+
+## How to run
+
+python main.py
 
 ## Example Usage
 
